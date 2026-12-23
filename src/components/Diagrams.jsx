@@ -64,4 +64,16 @@ export function TerraprevDiagram() {
   )
 }
 
-export const diagrams = { pokerag: PokeragDiagram, snuggle: SnuggleDiagram, terraprev: TerraprevDiagram }
+export function VideoCreatorDiagram() {
+  return (
+    <Flow caption="Claude writes the recipe. Every step after that runs on my Mac.">
+      <Step title="Recipe">One JSON file: what to say, what to show, and when.</Step>
+      <Step title="Check">News only: one unsourced number stops the build.</Step>
+      <Step title="Voice">Kokoro reads each line and times every word.</Step>
+      <Step title="Render" accent>Remotion draws every frame, in step with the voice.</Step>
+      <Step title="Post pack">Video, cover, title, caption and description.</Step>
+    </Flow>
+  )
+}
+
+export const diagrams = { pokerag: PokeragDiagram, snuggle: SnuggleDiagram, terraprev: TerraprevDiagram, videoCreator: VideoCreatorDiagram }

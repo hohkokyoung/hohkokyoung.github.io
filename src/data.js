@@ -186,6 +186,49 @@ export const work = [
     diagram: 'snuggle',
   },
   {
+    id: 'video-creator',
+    title: 'Video Creator',
+    kind: 'Creative tool, video pipeline',
+    year: '2026',
+    tagline: 'Topic in. Video out.',
+    summary:
+      'Give it a topic and get back a narrated, animated, captioned short, ready to post. Claude writes the script, I approve the story, and one command makes the rest on my Mac.',
+    highlights: [
+      {
+        title: 'Right on cue',
+        body: 'Every spoken word has a timestamp, so each picture lands on its word. Change a line and the scene retimes itself.',
+      },
+      {
+        title: 'Wrong number? No video.',
+        body: 'In news videos, every number must match a saved quote from its source, or the build stops.',
+      },
+      {
+        title: 'Diagrams to 3D worlds',
+        body: 'Every explainer scene is drawn in code with React and Three.js, not stock footage. New ones get built when a topic needs them.',
+      },
+      {
+        title: 'Ready to post',
+        body: 'Each video ships with its title, caption, description and cover.',
+      },
+    ],
+    stack: ['Remotion', 'React', 'TypeScript', 'Three.js', 'Python', 'Kokoro TTS', 'Claude Code'],
+    links: [{ label: 'Watch a full one, 69 seconds', href: 'media/video-creator-ride-app.mp4?v=98024089' }],
+    note: 'Source is private. Happy to walk through it on a call.',
+    media: { type: 'video', src: 'media/video-creator-promo.mp4?v=5bdd3215', hd: 'media/video-creator-promo-hd.mp4?v=baf2345a', poster: 'media/video-creator-poster.jpg?v=b6787c74', audio: true },
+    gallery: {
+      device: 'phone',
+      shots: [
+        { src: 'media/video-creator-cells.jpg?v=13c88f39', caption: 'Ride app: searching seven cells, not the whole city' },
+        { src: 'media/video-creator-eta.jpg?v=f2961c71', caption: 'Ride app: the closest car isn’t the quickest' },
+        { src: 'media/video-creator-convolution.jpg?v=0f26d027', caption: 'Neural network: one step of convolution, worked out' },
+        { src: 'media/video-creator-phone.jpg?v=905223f9', caption: 'A made-up music app’s year in review' },
+        { src: 'media/video-creator-globe.jpg?v=8de7583d', caption: 'What if Earth stopped: the globe, in 3D' },
+        { src: 'media/video-creator-harbour.jpg?v=bb616882', caption: 'What if Earth stopped: the harbour, in 3D' },
+      ],
+    },
+    diagram: 'videoCreator',
+  },
+  {
     id: 'ticket-rag',
     title: 'Ticket RAG',
     kind: 'AI retrieval, evaluation',
