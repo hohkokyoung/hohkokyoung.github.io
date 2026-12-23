@@ -212,8 +212,10 @@ export const work = [
       },
     ],
     stack: ['Remotion', 'React', 'TypeScript', 'Three.js', 'Python', 'Kokoro TTS', 'Claude Code'],
-    links: [{ label: 'Watch a full one, 69 seconds', href: 'media/video-creator-ride-app.mp4?v=98024089' }],
-    note: 'Source is private. Happy to walk through it on a call.',
+    links: [
+      { label: 'Source', href: 'https://github.com/hohkokyoung/video-creator' },
+      { label: 'Watch a full one, 69 seconds', href: 'media/video-creator-ride-app.mp4?v=98024089' },
+    ],
     media: { type: 'video', src: 'media/video-creator-promo.mp4?v=5bdd3215', hd: 'media/video-creator-promo-hd.mp4?v=baf2345a', poster: 'media/video-creator-poster.jpg?v=b6787c74', audio: true },
     gallery: {
       device: 'phone',
